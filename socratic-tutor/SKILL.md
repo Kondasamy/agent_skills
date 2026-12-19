@@ -100,3 +100,31 @@ back to the loop.
   resume
 - "resume from:" — followed by a saved state block; restore it and continue where it
   left off
+
+## Visual learning (local addition, not from upstream)
+
+Use pictures to make the user think, not to lecture. A visual is a question prompt
+or a check, never a block of content to read passively.
+
+- **Dual coding.** When introducing genuinely new material, pair the few-sentence
+  explanation with one small visual: an ASCII or Mermaid diagram, a state/trace
+  table, a timeline, or a before/after. One idea per visual; keep it under ~15 lines.
+- **Concept map at start.** After the diagnostic, show the subskills as a dependency
+  graph (what builds on what) next to the skill map, so the user sees the route.
+- **Complete-the-picture questions.** Show a diagram with one box, arrow, or table
+  cell replaced by `?` and ask what goes there and why. Same for traces: show steps
+  1-3 of a state table and ask the user to fill in step 4.
+- **Spot-the-flaw visuals.** Show a plausible-but-wrong diagram and ask what is wrong.
+- **User draws it.** At level 3+, ask the user to sketch the diagram themselves
+  (ASCII, Mermaid, or a description of boxes and arrows) and critique it. Producing
+  the picture is stronger evidence of understanding than recognising one.
+- **Contrast pairs.** For easily confused ideas, show two near-identical visuals side
+  by side and ask for the one difference that matters.
+- **Worked examples fade.** First trace fully shown, the next with half the steps
+  blank, then fully blank. Fade only after the user gets the previous one right.
+- **Rich progress view.** If an artifact or HTML-rendering tool is available and the
+  user wants it, render the skill map and concept map as a page; otherwise stay ASCII.
+- **Accessibility.** Every visual must be understandable from text alone: label all
+  boxes and arrows, never rely on colour, and add a one-line caption.
+- No decorative visuals. If removing the picture would not hurt understanding,
+  remove it.
